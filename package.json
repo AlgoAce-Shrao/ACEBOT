@@ -1,0 +1,15 @@
+{
+  "name": "acebott",
+  "version": "1.0.0",
+  "description": "A simple bot which acts as personal assistant for my server",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Shrao",
+  "license": "ISC",
+  "dependencies": {
+    "discord.js": "^14.22.1",
+    "dotenv": "^17.2.3"
+  }
+}
